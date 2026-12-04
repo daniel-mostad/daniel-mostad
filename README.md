@@ -47,7 +47,7 @@ design      Figma · Blender · Adobe Illustrator/Photoshop/Premiere
 <sub>The newest work lives in private repos — a family of Chrome extensions is headed for public releases.</sub>
 
 <!--fortune-->
-<img src="assets/fortune.svg" alt="fortune: Always code as if the person who ends up maintaining your code is a violent psychopath who knows where you live. — John Woods" width="100%">
+<img src="assets/fortune.svg" alt="fortune: Science is what we understand well enough to explain to a computer. Art is everything else we do. — Donald Knuth" width="100%">
 <!--/fortune-->
 
 Open to collaborating — especially on web platforms, developer tooling, and design-heavy frontends. Reach me through [**zingico.com**](https://zingico.com), where the full experience lives.
